@@ -1,0 +1,8 @@
+{
+  "name": "compwise-capstone",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Compensation planning and pay equity capstone starter",
+  "scripts": { "start": "node server.js", "dev": "node --watch server.js" },
+  "dependencies": { "express": "^4.21.2" }
+}
