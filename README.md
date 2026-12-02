@@ -1,3 +1,6 @@
+NAME: MARNENI GOPICHAND
+PRN: 250200492
+SEC: 7
 # CompWise — Compensation Planning & Pay Equity
 
 A full stack capstone starter for compensation review workflows. Built with Node.js, Express, and a lightweight browser UI. Data is stored locally in `data.json` and seeded on first run.
